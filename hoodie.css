@@ -1,0 +1,140 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #FBF9F6;
+  color: #2A2326;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+header {
+  background-color: #F6E7A6;
+  padding: 20px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;      
+}
+
+nav li {
+  display: inline-block; 
+  margin: 8px 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.h {
+  background-color: #F6E7A6;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.bouton {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 28px;
+  background-color: #1F2A44;
+  color: white;
+  border-radius: 30px;
+}
+
+.bouton:hover {
+  background-color: #2A2326;
+}
+.produit {
+  display: inline-block;
+  width: 200px;
+  margin: 10px;
+  vertical-align: top;
+}
+
+.photo {
+  height: 240px;
+  border-radius: 12px;
+  border: 1px solid #dddddd;
+}
+
+.produit h3 {
+  margin-top: 10px;
+  font-size: 18px;
+}
+.blanc  { background-color: #FFFFFF; }
+.beurre { background-color: #F6E7A6; }
+.rose   { background-color: #F4C2CF; }
+.ciel   { background-color: #BCD7EC; }
+.navy   { background-color: #1F2A44; }
+.gris   { background-color: #CBCBD0; }
+.marron { background-color: #7B5238; }
+.noir   { background-color: #1E1E1E; }
+.g {
+  background-color: #F0EEEA;
+}
+footer {
+  background-color: #2A2326;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.produit img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+.gr{
+  text-align: center;
+  padding: 40px 20px;
+  background: white; 
+}
+.noni{
+  display: flex;
+  justify-content: space-between;
+  gap: 20PX;
+  margin-top: 20px;
+}
+.a{
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+.why{
+  background: #BCD7EC; 
+  display: grid;
+  color: #fff6e5;
+}

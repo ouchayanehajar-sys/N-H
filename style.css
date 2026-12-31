@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5eee6;
+  color: #3b2b24;
+}
+section {
+  padding: 40px 20px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.accueil {
+  background-color: #3e2e27;
+  color: #f5eee6;
+  text-align: center;
+}
+.bouton {
+  display: inline-block;
+  background-color: #3e2e27;
+  color: #f5eee6;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+.accueil .bouton {
+  background-color: #f5eee6;
+  color: #3e2e27;
+}
+.produits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.produit {
+  width: 260px;
+  background-color: #fffaf4;
+  border: 1px solid #e2d4c4;
+  padding: 15px;
+}
+.photo {
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3e2e27;
+}
+.pastille {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid #bbb;
+}
+.creme    { background-color: #eadfcf; }
+.beige    { background-color: #cdb99f; }
+.camel    { background-color: #a98866; }
+.moka     { background-color: #6f5242; color: #f5eee6; }
+.chocolat { background-color: #4a372d; color: #f5eee6; }
+footer {
+  background-color: #3e2e27;
+  color: #f5eee6;
+  padding: 30px 20px;
+}
+.tailles input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.tailles label span {
+  display: inline-block;
+  width: 38px;
+  height: 38px;
+  line-height: 36px;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: center;
+  border: 1px solid #3b2a20;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.tailles input:checked + span {
+  background: #3b2a20;
+  color: white;
+}
+

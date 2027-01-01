@@ -60,7 +60,8 @@ nav a:hover {
 footer {
   background-color: #3e2e27;
   color: #f5eee6;
-  padding: 30px 20px;
+  text-align: center;
+  padding: 20px;
 }
 .tailles input {
   position: absolute;
@@ -82,5 +83,75 @@ footer {
 .tailles input:checked + span {
   background: #3b2a20;
   color: white;
+}
+#apropos h1{
+  text-align: center;
+}
+.gr{
+  text-align: center;
+  padding: 40px 20px;
+  background: #f5efe6; 
+}
+.noni{
+  display: flex;
+  justify-content: space-between;
+  gap: 20PX;
+  margin-top: 20px;
+}
+.a{
+  flex: 1;
+  background: #ede6da;
+  padding: 20px;
+  border-radius: 12px;
+}
+.why{
+  background: #3e2f1e; 
+  display: grid;
+  color: #fff6e5;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+#Contact h1{
+  text-align: center;
+}
+#Contact .contact{
+  margin: 40px auto;
+}
+
+.contact{
+  background: #f5efe6;
+  display: flex;
+  gap: 50px;
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  border-radius: 10px;
+}
+.gauche{ width: 40%; }
+.gauche h1{ color: #3e2f1e; }
+.gauche h3{ margin-top: 25px; margin-bottom: 5px; }
+.gauche p{ color: #5c4a33; margin: 0; }
+.gauche a{ color: #5c4a33; text-decoration: none; display: block; }
+.droite{ 
+  width: 60%;
+  background: #ede6da;
+  border: 1px solid #D9CDBB;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0,5);
+ }
+.droite h3{ color: #3e2f1e; margin-top: 0%;}
+.ligne{ display: flex; gap: 15px; }
+.ligne div{ flex: 1; }
+label{ display: block; margin: 12px 0 5px; font-size: 14px; }
+input, textarea{
+  width: 100%; padding: 10px; border: 1px solid #D9CDBB;
+  border-radius: 6px; box-sizing: border-box;
+}
+textarea{ height: 90px; resize: none; }
+button{
+  margin-top: 15px; background: #7A5C3A; color: white;
+  border: none; padding: 10px 25px; border-radius: 6px; cursor: pointer;
 }
 

@@ -51,6 +51,7 @@ nav a:hover {
   height: 22px;
   border-radius: 50%;
   border: 1px solid #bbb;
+  cursor: pointer;
 }
 .creme    { background-color: #eadfcf; }
 .beige    { background-color: #cdb99f; }
@@ -67,6 +68,19 @@ footer {
   position: absolute;
   opacity: 0;
   pointer-events: none;
+}
+.tailles {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.tailles label {
+  width: auto;
+  margin: 0;
 }
 .tailles label span {
   display: inline-block;
@@ -112,10 +126,10 @@ footer {
   justify-content: center;
   align-items: center;
 }
-#Contact h1{
+#contact  h1{
   text-align: center;
 }
-#Contact .contact{
+#contact .contact{
   margin: 40px auto;
 }
 
@@ -153,5 +167,46 @@ textarea{ height: 90px; resize: none; }
 button{
   margin-top: 15px; background: #7A5C3A; color: white;
   border: none; padding: 10px 25px; border-radius: 6px; cursor: pointer;
+}
+#btn-mode {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 20px;
+  background: #6f5242;
+  color: white;
+  cursor: pointer;
+}
+
+body.sombre,
+body.sombre header,
+body.sombre nav,
+body.sombre section {
+  background-color: #1e1714;
+  color: #f5eee6;
+}
+
+body.sombre .produit {
+  background-color: #2d231e;
+}
+
+body.sombre h1,
+body.sombre h2,
+body.sombre h3,
+body.sombre a,
+body.sombre .tailles span {
+  color: #f5eee6;
+}
+
+body.sombre .tailles span {
+  border-color: #f5eee6;
+}
+
+body.sombre .tailles input:checked + span {
+  background: #f5eee6;
+  color: #1e1714;
 }
 
